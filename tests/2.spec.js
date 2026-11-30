@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 
-test.only('Пользователь может сделать заказ', async ({ page }) => {
+test('Пользователь может сделать заказ', async ({ page }) => {
   await page.goto('file:///Users/sniper/pw9/burger-order.html');
 
   await page.getByRole('textbox', { name: 'Имя клиента:' }).click();
